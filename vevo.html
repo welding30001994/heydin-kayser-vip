@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube Vault · Biblioteca local</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:"Exo 2",sans-serif; min-height:100vh; color:#f2f4f5;
+  background:
+    radial-gradient(ellipse at 82% 0%, rgba(139,213,208,.09), transparent 34%),
+    radial-gradient(ellipse at 20% 18%, rgba(201,169,110,.08), transparent 30%),
+    #090d12;
+}
+header{
+  padding:26px clamp(18px,3vw,40px);
+  background:linear-gradient(115deg,rgba(24,34,43,.96),rgba(15,23,30,.86));
+  border-bottom:1px solid rgba(201,169,110,.17);
+}
+h1{
+  font-family:"Orbitron",sans-serif; font-size:clamp(1.1rem,2.4vw,1.6rem);
+  background:linear-gradient(100deg,#f3dfb5,#b99a63 65%,#8bd5d0);
+  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
+  letter-spacing:1.5px;
+}
+header p{ color:#9baab4; font-size:.85rem; margin-top:6px; }
+main{ padding:clamp(18px,3vw,40px); max-width:1400px; margin:0 auto; }
+.cat-title{
+  font-family:"Orbitron",sans-serif; font-size:1rem; color:#e7c98d;
+  margin:28px 0 14px; display:flex; align-items:center; gap:10px;
+  border-bottom:1px solid rgba(201,169,110,.17); padding-bottom:10px;
+}
+.cat-title:first-of-type{ margin-top:0; }
+.cat-title span{ color:#9baab4; font-size:.8rem; font-weight:400; }
+.grid{
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:18px;
+}
+.video{
+  background:linear-gradient(145deg,rgba(24,34,43,.94),rgba(14,21,28,.94));
+  border:1px solid rgba(201,169,110,.14); border-radius:16px;
+  overflow:hidden; transition:transform .3s ease, border-color .3s ease;
+  box-shadow:0 12px 30px rgba(0,0,0,.14);
+  display:flex; flex-direction:column;
+}
+.video:hover{ transform:translateY(-5px); border-color:rgba(201,169,110,.5); }
+.video img{ width:100%; aspect-ratio:16/9; object-fit:cover; display:block; }
+.video .body{ padding:14px 16px 16px; display:flex; flex-direction:column; gap:8px; flex:1; }
+.video h3{ font-size:.95rem; font-weight:700; line-height:1.35; }
+.video .desc{ color:#9baab4; font-size:.8rem; line-height:1.4; }
+.video .msg{
+  color:#8bd5d0; font-style:italic; font-size:.8rem;
+  border-left:2px solid #8bd5d0; padding-left:8px;
+}
+.video .watch{
+  margin-top:auto; display:inline-flex; align-items:center; gap:8px;
+  justify-content:center; padding:10px 14px; border-radius:10px;
+  background:linear-gradient(110deg,#e8d2a4,#b08c53); color:#111820;
+  font-weight:700; text-decoration:none; font-size:.82rem;
+  transition:filter .2s ease;
+}
+.video .watch:hover{ filter:brightness(1.1); }
+footer{
+  text-align:center; padding:26px 16px; color:#9baab4; opacity:.6;
+  font-size:.75rem; border-top:1px solid rgba(201,169,110,.17); margin-top:40px;
+}
+@media(max-width:420px){ .grid{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1><i class="fas fa-play-circle" style="color:#c9a96e"></i> YOUTUBE VAULT</h1>
+  <p>Biblioteca local · 4 videos · 1 categoría</p>
+</header>
+<main><h2 class="cat-title"><i class="fas fa-folder-open"></i> TRADING <span>(4)</span></h2><div class="grid">
+        <article class="video">
+          <a href="https://www.youtube.com/watch?v=yOjewoajQCM" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/yOjewoajQCM/hqdefault.jpg" alt="Cómo usar Forex Factory como un profesional" loading="lazy">
+          </a>
+          <div class="body">
+            <h3>Cómo usar Forex Factory como un profesional</h3>
+            <p class="desc">El primero es único y reconocible para quienes ya conocen Forex Factory; el segundo te diferencia de tanto canal que vende humo.
+
+Un consejo: evita usar &quot;Forex Factory&quot; como parte literal del nombre del canal, porque es una marca registrada y YouTube podría reclamarla o afectar tu canal. Mejor referenciarla en los títulos y descripciones.</p>
+            
+            <a class="watch" href="https://www.youtube.com/watch?v=yOjewoajQCM" target="_blank" rel="noopener">
+              <i class="fas fa-play"></i> Ver en YouTube
+            </a>
+          </div>
+        </article>
+        <article class="video">
+          <a href="https://www.youtube.com/watch?v=4x4XLreIB68" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/4x4XLreIB68/hqdefault.jpg" alt="Gané 500 dólares en trading en un día… y así fue como pasó" loading="lazy">
+          </a>
+          <div class="body">
+            <h3>Gané 500 dólares en trading en un día… y así fue como pasó</h3>
+            <p class="desc">En este video te cuento exactamente cómo fue mi jornada: qué operé, cómo lo hice, cuánto arriesgué y qué emociones aparecieron en el camino. No te voy a vender humo ni prometerte resultados: te muestro la realidad de un día en el que todo salió bien, pero también te explico por qué esto NO es la norma.</p>
+            
+            <a class="watch" href="https://www.youtube.com/watch?v=4x4XLreIB68" target="_blank" rel="noopener">
+              <i class="fas fa-play"></i> Ver en YouTube
+            </a>
+          </div>
+        </article>
+        <article class="video">
+          <a href="https://www.youtube.com/watch?v=btY3-z5ser8" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/btY3-z5ser8/hqdefault.jpg" alt="Esto cambió mi forma de hacer trading PARA SIEMPRE" loading="lazy">
+          </a>
+          <div class="body">
+            <h3>Esto cambió mi forma de hacer trading PARA SIEMPRE</h3>
+            <p class="desc">🔥 ¡Un cambio de mentalidad puede cambiarlo TODO! Aprende la lección que transformó mi manera de operar, mejoró mis decisiones y me enseñó que en el trading la disciplina vale más que la suerte. ¡Prepárate para llevar tu trading al siguiente nivel! 📈</p>
+            
+            <a class="watch" href="https://www.youtube.com/watch?v=btY3-z5ser8" target="_blank" rel="noopener">
+              <i class="fas fa-play"></i> Ver en YouTube
+            </a>
+          </div>
+        </article>
+        <article class="video">
+          <a href="https://www.youtube.com/watch?v=OzVJS-QBOGs" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/OzVJS-QBOGs/hqdefault.jpg" alt="Power of 3 ICT: La Estrategia que los Bancos No Quieren que Veas" loading="lazy">
+          </a>
+          <div class="body">
+            <h3>Power of 3 ICT: La Estrategia que los Bancos No Quieren que Veas</h3>
+            <p class="desc">¿Cansado de que te saquen del mercado justo antes de que el precio se mueva a tu favor? En este video te explico el Power of 3 (AMD) de ICT, el modelo que revela cómo se construye cada vela y cada sesión:
+
+🔹 Acumulación: donde el dinero inteligente se posiciona
+🔹 Manipulación: el falso movimiento que atrapa a los traders minoristas
+🔹 Distribución: el verdadero movimiento del precio
+
+📌 En este video verás:
+✅ Qué es el Power of 3 y cómo aplicarlo
+✅ Cómo identificar la manipulación (Judas Swing)
+✅ Ejemplos reales en gráficos
+✅ Cómo mejorar tus entradas y tu gestión del riesgo
+
+👍 Si te sirvió, dale like, suscríbete y activa la campanita para más contenido de trading e ICT.
+
+💬 Cuéntame en los comentarios: ¿qué par o activo operas?</p>
+            
+            <a class="watch" href="https://www.youtube.com/watch?v=OzVJS-QBOGs" target="_blank" rel="noopener">
+              <i class="fas fa-play"></i> Ver en YouTube
+            </a>
+          </div>
+        </article></div></main>
+<footer>© 2026 · Beaver Trading · Biblioteca exportada</footer>
+</body>
+</html>
